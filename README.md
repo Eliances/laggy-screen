@@ -6,6 +6,11 @@ O jogo continua rodando normalmente, no FPS real, e recebe todo o teclado, mouse
 - Funciona com o jogo em **tela cheia**, **janela sem bordas** ou **janela**.
 - O **OBS consegue capturar** o overlay, então a live/gravação mostra o FPS reduzido. Isso pode ser desligado no menu.
 
+## Download
+Executável pronto (Windows x64): [`bin/laggy-screen.exe`](bin/laggy-screen.exe). Não precisa instalar.
+O hash SHA-256 está em `bin/laggy-screen.exe.sha256`.
+O executável não é assinado, então o Windows SmartScreen pode mostrar um aviso ("Mais informações" → "Executar assim mesmo").
+
 ## Como funciona
 
 1. A **janela do jogo** é capturada com **Windows.Graphics.Capture** (a mesma API do "Captura de janela (WGC)" do OBS).
